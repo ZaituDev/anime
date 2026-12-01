@@ -14,7 +14,7 @@ A structured catalog of anime series organized alphabetically.
 | :--- | :--- | :--- | :--- | :--- |
 | Season 01 | 720p HEVC | 1–26 | [ToonWorld4All](https://toonworld4all.me/) | [PixelDrain](https://pixeldrain.dev/u/cCML5ZmT) |
 | Season 02 | 720p HEVC | 27–38 | [ToonWorld4All](https://toonworld4all.me/) | [PixelDrain](https://pixeldrain.dev/u/FZdpXSBU) |
-| Season 03 | 720p HEVC | 39–58 | [ToonWorld4All](https://toonworld4all.me/) | [PixelDrain](https://pixeldrain.dev/u/cCML5ZmT) |
+| Season 03 | 720p HEVC | 39–58 | [ToonWorld4All](https://toonworld4all.me/) | [PixelDrain](https://pixeldrain.dev/u/gBMj2sd6) |
 | Season 04 | 720p HEVC | 59–75 | [ToonWorld4All](https://toonworld4all.me/) | [PixelDrain](https://pixeldrain.dev/u/d4TijBnz) |
 <details>
 <summary>Additional Notes</summary>
